@@ -1,0 +1,138 @@
+2025-09-08 00:10:18 [main] INFO  rutaemergencia.Service.SimuladorAmbulancias - Iniciando simulación de asignación de ambulancias...
+2025-09-08 00:11:37 [main] INFO  rutaemergencia.Service.SimuladorAmbulancias - Iniciando simulación de atención de accidentes por ambulancias...
+2025-09-08 00:12:04 [main] INFO  rutaemergencia.Service.SimuladorAmbulancias - Iniciando simulación de atención de accidentes por ambulancias...
+2025-09-08 00:16:39 [main] INFO  rutaemergencia.Service.SimuladorAmbulancias - Iniciando simulación de asignación de ambulancias...
+2025-09-08 00:17:10 [main] INFO  rutaemergencia.Service.SimuladorAmbulancias - Iniciando simulación de asignación de ambulancias...
+2025-09-08 00:23:05 [main] INFO  rutaemergencia.Service.SimuladorAmbulancias - Iniciando simulación de asignación de ambulancias...
+2025-09-08 00:23:42 [main] INFO  rutaemergencia.Service.SimuladorAmbulancias - Recorridos finales de las ambulancias:
+2025-09-08 00:23:42 [main] INFO  rutaemergencia.Service.SimuladorAmbulancias - ____°_______________°|=| //Ambulancia #1|| Numero atendidos:2
+
+2025-09-08 00:23:42 [main] INFO  rutaemergencia.Service.SimuladorAmbulancias - __________°____°_______________°|=| //Ambulancia #2|| Numero atendidos:3
+
+2025-09-08 00:23:42 [main] INFO  rutaemergencia.Service.SimuladorAmbulancias - _________°___°_°_________°|=| //Ambulancia #3|| Numero atendidos:4
+
+2025-09-08 00:23:42 [main] INFO  rutaemergencia.Service.SimuladorAmbulancias - ____°____________°|=| //Ambulancia #4|| Numero atendidos:2
+
+2025-09-08 00:23:42 [main] INFO  rutaemergencia.Service.SimuladorAmbulancias - |=| //Ambulancia #5|| Numero atendidos:0
+
+2025-09-08 00:24:27 [main] INFO  rutaemergencia.Service.SimuladorAmbulancias - Iniciando simulación de asignación de ambulancias...
+2025-09-08 00:24:48 [main] INFO  rutaemergencia.Service.SimuladorAmbulancias - Iniciando simulación de asignación de ambulancias...
+2025-09-08 00:25:03 [main] INFO  rutaemergencia.Service.SimuladorAmbulancias - Iniciando simulación de asignación de ambulancias...
+2025-09-08 00:25:10 [main] INFO  rutaemergencia.Service.SimuladorAmbulancias - Iniciando simulación de asignación de ambulancias...
+2025-09-08 00:25:18 [main] INFO  rutaemergencia.Service.SimuladorAmbulancias - Iniciando simulación de asignación de ambulancias...
+2025-09-08 00:26:32 [main] INFO  rutaemergencia.Service.SimuladorAmbulancias - Iniciando simulación de asignación de ambulancias...
+2025-09-08 00:27:07 [main] INFO  rutaemergencia.Service.SimuladorAmbulancias - Recorridos finales de las ambulancias:
+2025-09-08 00:27:07 [main] INFO  rutaemergencia.Service.SimuladorAmbulancias - ____________°_________°__________°_____°__________________°|=| //Ambulancia #1|| Numero atendidos:5
+
+2025-09-08 00:27:07 [main] INFO  rutaemergencia.Service.SimuladorAmbulancias - |=| //Ambulancia #2|| Numero atendidos:0
+
+2025-09-08 00:27:07 [main] INFO  rutaemergencia.Service.SimuladorAmbulancias - __________________°|=| //Ambulancia #3|| Numero atendidos:1
+
+2025-09-08 00:27:07 [main] INFO  rutaemergencia.Service.SimuladorAmbulancias - ____________________°________________°____________°______°________°____________°________°_______________°|=| //Ambulancia #4|| Numero atendidos:8
+
+2025-09-08 00:27:07 [main] INFO  rutaemergencia.Service.SimuladorAmbulancias - __________°|=| //Ambulancia #5|| Numero atendidos:1
+
+2025-09-08 00:27:26 [main] INFO  rutaemergencia.Service.SimuladorAmbulancias - Iniciando simulación de asignación de ambulancias...
+2025-09-08 00:28:02 [main] INFO  rutaemergencia.Service.SimuladorAmbulancias - Recorridos finales de las ambulancias:
+2025-09-08 00:28:02 [main] INFO  rutaemergencia.Service.SimuladorAmbulancias - _____°________°|=| //Ambulancia #1|| Numero atendidos:2
+
+2025-09-08 00:28:02 [main] INFO  rutaemergencia.Service.SimuladorAmbulancias - ______________°________°_________°____________°|=| //Ambulancia #2|| Numero atendidos:4
+
+2025-09-08 00:28:02 [main] INFO  rutaemergencia.Service.SimuladorAmbulancias - |=| //Ambulancia #3|| Numero atendidos:0
+
+2025-09-08 00:28:02 [main] INFO  rutaemergencia.Service.SimuladorAmbulancias - __°|=| //Ambulancia #4|| Numero atendidos:1
+
+2025-09-08 00:28:02 [main] INFO  rutaemergencia.Service.SimuladorAmbulancias - _______________°___°_________°|=| //Ambulancia #5|| Numero atendidos:3
+
+2025-09-08 00:28:02 [main] INFO  rutaemergencia.Service.SimuladorAmbulancias - __°__°|=| //Ambulancia #6|| Numero atendidos:2
+
+2025-09-08 00:28:02 [main] INFO  rutaemergencia.Service.SimuladorAmbulancias - |=| //Ambulancia #7|| Numero atendidos:0
+
+2025-09-08 00:28:11 [main] INFO  rutaemergencia.Service.SimuladorAmbulancias - Iniciando simulación de asignación de ambulancias...
+2025-09-08 00:28:49 [main] INFO  rutaemergencia.Service.SimuladorAmbulancias - Recorridos finales de las ambulancias:
+2025-09-08 00:28:49 [main] INFO  rutaemergencia.Service.SimuladorAmbulancias - __°|=| //Ambulancia #1|| Numero atendidos:1
+
+2025-09-08 00:28:49 [main] INFO  rutaemergencia.Service.SimuladorAmbulancias - ______________°________________°|=| //Ambulancia #2|| Numero atendidos:2
+
+2025-09-08 00:28:49 [main] INFO  rutaemergencia.Service.SimuladorAmbulancias - _________°|=| //Ambulancia #3|| Numero atendidos:1
+
+2025-09-08 00:29:20 [main] INFO  rutaemergencia.Service.SimuladorAmbulancias - Iniciando simulación de asignación de ambulancias...
+2025-09-08 00:29:52 [main] INFO  rutaemergencia.Service.SimuladorAmbulancias - Iniciando simulación de asignación de ambulancias...
+2025-09-08 00:29:58 [main] INFO  rutaemergencia.Service.SimuladorAmbulancias - Iniciando simulación de asignación de ambulancias...
+2025-09-08 00:30:02 [main] INFO  rutaemergencia.Service.SimuladorAmbulancias - Iniciando simulación de asignación de ambulancias...
+2025-09-08 00:30:05 [main] INFO  rutaemergencia.Service.SimuladorAmbulancias - Iniciando simulación de asignación de ambulancias...
+2025-09-08 00:30:17 [main] INFO  rutaemergencia.Service.SimuladorAmbulancias - Iniciando simulación de asignación de ambulancias...
+2025-09-08 00:30:20 [main] INFO  rutaemergencia.Service.SimuladorAmbulancias - Iniciando simulación de asignación de ambulancias...
+2025-09-08 00:30:23 [main] INFO  rutaemergencia.Service.SimuladorAmbulancias - Iniciando simulación de asignación de ambulancias...
+2025-09-08 00:30:29 [main] INFO  rutaemergencia.Service.SimuladorAmbulancias - Iniciando simulación de asignación de ambulancias...
+2025-09-08 00:30:41 [main] INFO  rutaemergencia.Service.SimuladorAmbulancias - Iniciando simulación de asignación de ambulancias...
+2025-09-08 00:30:44 [main] INFO  rutaemergencia.Service.SimuladorAmbulancias - Iniciando simulación de asignación de ambulancias...
+2025-09-08 00:30:48 [main] INFO  rutaemergencia.Service.SimuladorAmbulancias - Iniciando simulación de asignación de ambulancias...
+2025-09-08 00:31:44 [main] INFO  rutaemergencia.Service.SimuladorAmbulancias - Recorridos finales de las ambulancias:
+2025-09-08 00:31:44 [main] INFO  rutaemergencia.Service.SimuladorAmbulancias - ____°|=| //Ambulancia #1|| Numero atendidos:1
+
+2025-09-08 00:31:44 [main] INFO  rutaemergencia.Service.SimuladorAmbulancias - ______________°________°_________°_________________°________________°|=| //Ambulancia #2|| Numero atendidos:5
+
+2025-09-08 00:31:44 [main] INFO  rutaemergencia.Service.SimuladorAmbulancias - ___________°|=| //Ambulancia #3|| Numero atendidos:1
+
+2025-09-08 00:31:44 [main] INFO  rutaemergencia.Service.SimuladorAmbulancias - |=| //Ambulancia #4|| Numero atendidos:0
+
+2025-09-08 00:32:32 [main] INFO  rutaemergencia.Service.SimuladorAmbulancias - Iniciando simulación de asignación de ambulancias...
+2025-09-08 00:33:11 [main] INFO  rutaemergencia.Service.SimuladorAmbulancias - Recorridos finales de las ambulancias:
+2025-09-08 00:33:11 [main] INFO  rutaemergencia.Service.SimuladorAmbulancias - |=| //Ambulancia #1|| Numero atendidos:0
+
+2025-09-08 00:33:11 [main] INFO  rutaemergencia.Service.SimuladorAmbulancias - ___________°_________°|=| //Ambulancia #2|| Numero atendidos:2
+
+2025-09-08 00:33:11 [main] INFO  rutaemergencia.Service.SimuladorAmbulancias - _____________°|=| //Ambulancia #3|| Numero atendidos:1
+
+2025-09-08 00:33:11 [main] INFO  rutaemergencia.Service.SimuladorAmbulancias - |=| //Ambulancia #4|| Numero atendidos:0
+
+2025-09-08 00:33:11 [main] INFO  rutaemergencia.Service.SimuladorAmbulancias - _______°________°|=| //Ambulancia #5|| Numero atendidos:2
+
+2025-09-08 00:33:11 [main] INFO  rutaemergencia.Service.SimuladorAmbulancias - _______°_°|=| //Ambulancia #6|| Numero atendidos:2
+
+2025-09-08 00:38:00 [main] INFO  rutaemergencia.Service.SimuladorAmbulancias - Iniciando simulación de asignación de ambulancias...
+2025-09-08 00:38:33 [main] INFO  rutaemergencia.Service.SimuladorAmbulancias - Recorridos finales de las ambulancias:
+2025-09-08 00:38:33 [main] INFO  rutaemergencia.Service.SimuladorAmbulancias - _______°______°|=| //Ambulancia #1|| Numero atendidos:2
+
+2025-09-08 00:38:33 [main] INFO  rutaemergencia.Service.SimuladorAmbulancias - |=| //Ambulancia #2|| Numero atendidos:0
+
+2025-09-08 00:38:33 [main] INFO  rutaemergencia.Service.SimuladorAmbulancias - _______°_________°|=| //Ambulancia #3|| Numero atendidos:2
+
+2025-09-08 00:38:33 [main] INFO  rutaemergencia.Service.SimuladorAmbulancias - ____________°_______°_____°______________°|=| //Ambulancia #4|| Numero atendidos:4
+
+2025-09-08 00:38:33 [main] INFO  rutaemergencia.Service.SimuladorAmbulancias - |=| //Ambulancia #5|| Numero atendidos:0
+
+2025-09-08 00:40:02 [main] INFO  rutaemergencia.App - Iniciando simulación de asignación de ambulancias...
+2025-09-08 00:40:35 [main] INFO  rutaemergencia.App - Recorridos finales de las ambulancias:
+2025-09-08 00:40:35 [main] INFO  rutaemergencia.App - ______________°|=| //Ambulancia #1|| Numero atendidos:1
+
+2025-09-08 00:40:35 [main] INFO  rutaemergencia.App - ________°|=| //Ambulancia #2|| Numero atendidos:1
+
+2025-09-08 00:40:35 [main] INFO  rutaemergencia.App - _____°|=| //Ambulancia #3|| Numero atendidos:1
+
+2025-09-08 00:40:35 [main] INFO  rutaemergencia.App - ______°|=| //Ambulancia #4|| Numero atendidos:1
+
+2025-09-08 00:40:35 [main] INFO  rutaemergencia.App - |=| //Ambulancia #5|| Numero atendidos:0
+
+2025-09-08 00:40:35 [main] INFO  rutaemergencia.App - ______°_______°|=| //Ambulancia #6|| Numero atendidos:2
+
+2025-09-08 00:40:35 [main] INFO  rutaemergencia.App - __°|=| //Ambulancia #7|| Numero atendidos:1
+
+2025-09-08 00:40:35 [main] INFO  rutaemergencia.App - _______°_____°___°|=| //Ambulancia #8|| Numero atendidos:3
+
+2025-09-08 00:42:17 [main] INFO  rutaemergencia.App - ===========|Iniciando simulación de asignación de ambulancias|=============
+2025-09-08 00:42:50 [main] INFO  rutaemergencia.App - Recorridos finales de las ambulancias:
+2025-09-08 00:42:50 [main] INFO  rutaemergencia.App - ___°|=| //Ambulancia #1|| Numero atendidos:1
+
+2025-09-08 00:42:50 [main] INFO  rutaemergencia.App - ___°|=| //Ambulancia #2|| Numero atendidos:1
+
+2025-09-08 00:42:50 [main] INFO  rutaemergencia.App - ______°|=| //Ambulancia #3|| Numero atendidos:1
+
+2025-09-08 00:42:50 [main] INFO  rutaemergencia.App - ____________°|=| //Ambulancia #4|| Numero atendidos:1
+
+2025-09-08 00:42:50 [main] INFO  rutaemergencia.App - _____________°______°|=| //Ambulancia #5|| Numero atendidos:2
+
+2025-09-08 00:42:50 [main] INFO  rutaemergencia.App - ________°|=| //Ambulancia #6|| Numero atendidos:1
+
+2025-09-08 00:42:50 [main] INFO  rutaemergencia.App - ==============|Final de la simulacion|============
